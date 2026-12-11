@@ -32,3 +32,7 @@ clang -Wall -Wextra -Werror -I /path/to/Chaos-Core/sdk/include src/main.c tests/
 主机单测、Core ARM 模型与精确固件接口验证分别记录在 Core 的 ROADMAP；真机待验。
 
 本地独立 Git 仓库通过 Submodule 纳入 Core。远端尚未创建或推送，发布前需提供可获取的远端。
+
+
+2026-12-11：通过公共数字输入会话接入纯数字九宫格。确认才应用，返回取消，空值、
+超范围和溢出输入保留原设置。键盘模块自身增加“数字测试”；业务页面与按键均由共享组件绘制。
